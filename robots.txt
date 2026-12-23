@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://teacherssajobs-svg.github.io/ahmedelmassah-site/sitemap.xml
